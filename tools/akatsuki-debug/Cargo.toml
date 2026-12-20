@@ -1,0 +1,14 @@
+[package]
+name = "akatsuki-debug"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "akatsuki-debug"
+path = "src/main.rs"
+
+[dependencies]
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
+# HTTP requests for fetching logs
+ureq = "2"

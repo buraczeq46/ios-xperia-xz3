@@ -8,3 +8,10 @@ shim/out/
 xnu/out/
 xnu/out-*/
 __pycache__/
+# Environment files
+.env
+.env.*
+# CLI tools
+cli.mjs
+# Tracker queue
+TRACKER_QUEUE.md
